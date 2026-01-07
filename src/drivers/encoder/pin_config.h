@@ -1,0 +1,2 @@
+#define ENCODER_PIN_A 7
+#define ENCODER_PIN_B 6
